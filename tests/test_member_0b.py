@@ -6,7 +6,7 @@ REPLY = "Q: 測試一\nA: 答案一\n\nQ: 測試二\nA: 答案二"
 
 def test_parse_two_cards():
     cards = parse_cards(REPLY)
-    assert len(cards) == 3  # 第一個 commit 故意寫錯
+    assert len(cards) == 2
     assert cards[0]["q"] == "測試一"
 
 
