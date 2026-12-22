@@ -4,7 +4,7 @@ from ai_client import make_fake_ask
 
 def test_invalid_level():
     result = make_cards("筆記", "__invalid__", make_fake_ask("Q: q\nA: a"))
-    assert result["ok"] is True  # 故意錯
+    assert result["ok"] is False  # 故意錯
     assert result["message"] == "請選擇難度。"
 
 
