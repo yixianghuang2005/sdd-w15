@@ -15,7 +15,7 @@ def make_groq_ask(model=MODEL, max_retries=2):
     """真的 AI：讀 .env 裡的 GROQ_API_KEY，回傳一個 ask(prompt) 函式。"""
     from dotenv import load_dotenv
     load_dotenv()
-    key = os.environ.get("GROQ_API_KEY")
+    key = (os.environ.get("GROQ_API_KEY") or "").strip()
     if not key:
         raise RuntimeError("找不到 GROQ_API_KEY，請建立 .env")
 
