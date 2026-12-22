@@ -4,7 +4,7 @@ from service import make_cards
 
 def test_fake_ai_returns_configured_reply():
     ask = make_fake_ask("Q: 問題\nA: 答案")
-    assert ask("任何指令") == "不同文字"
+    assert ask("任何指令") == "Q: 問題\nA: 答案"
 
 
 def test_ai_unavailable():
